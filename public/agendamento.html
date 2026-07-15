@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Viva Bem — Agendamento</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="agendamento.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">💙 Clínica Viva Bem</div>
+      <nav>
+        <a href="index.html">Profissionais</a>
+        <a href="agendamento.html" class="active">Agendamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Agendar Consulta</h1>
+      <p>Escolha a especialidade, o profissional e o melhor horário para você.</p>
+    </section>
+
+    <!-- Passo 1 e 2: escolha de especialidade e profissional -->
+    <section class="card step-card">
+      <h2>1. Escolha a especialidade e o profissional</h2>
+      <div class="filters">
+        <div class="filter-field">
+          <label for="specialty-select">Especialidade</label>
+          <select id="specialty-select">
+            <option value="">Selecione uma especialidade</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="professional-select">Profissional</label>
+          <select id="professional-select" disabled>
+            <option value="">Selecione a especialidade primeiro</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Passo 2: datas e horários disponíveis -->
+    <section class="card step-card" id="availability-section" hidden>
+      <h2>2. Escolha a data e o horário</h2>
+      <div id="availability-status" class="status-message"></div>
+      <div id="availability-grid" class="availability-grid"></div>
+    </section>
+
+    <!-- Passo 3: dados do paciente -->
+    <section class="card step-card" id="booking-form-section" hidden>
+      <h2>3. Seus dados</h2>
+      <p class="selected-summary" id="selected-summary"></p>
+      <form id="booking-form">
+        <div class="filter-field">
+          <label for="patient-name">Nome completo</label>
+          <input type="text" id="patient-name" required placeholder="Seu nome completo" />
+        </div>
+        <div class="filter-field">
+          <label for="patient-cpf">CPF</label>
+          <input type="text" id="patient-cpf" required placeholder="000.000.000-00" maxlength="14" />
+        </div>
+        <button type="submit" class="btn-primary">Confirmar agendamento</button>
+      </form>
+      <div id="booking-status" class="status-message"></div>
+    </section>
+
+    <!-- Consulta e cancelamento por CPF -->
+    <section class="card step-card">
+      <h2>Meus agendamentos</h2>
+      <p class="text-muted">Consulte seus agendamentos informando o CPF utilizado na marcação.</p>
+      <form id="lookup-form" class="lookup-form">
+        <div class="filter-field">
+          <label for="lookup-cpf">CPF</label>
+          <input type="text" id="lookup-cpf" required placeholder="000.000.000-00" maxlength="14" />
+        </div>
+        <button type="submit" class="btn-secondary">Consultar</button>
+      </form>
+      <div id="lookup-status" class="status-message"></div>
+      <div id="appointments-list" class="appointments-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Clínica Viva Bem — Cuidar de você é a nossa prioridade.</p>
+    </div>
+  </footer>
+
+  <script src="agendamento.js"></script>
+</body>
+</html>

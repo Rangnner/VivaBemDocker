@@ -1,0 +1,174 @@
+.step-card {
+  margin-bottom: 24px;
+}
+
+.step-card h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+}
+
+.text-muted {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.availability-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.day-block {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  background: var(--bg);
+}
+
+.day-block h4 {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.day-block .no-slots {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.time-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.time-slot-btn {
+  border: 1px solid var(--primary);
+  background: #fff;
+  color: var(--primary-dark);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.time-slot-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.time-slot-btn.selected {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #fff;
+}
+
+.selected-summary {
+  background: rgba(15, 139, 141, 0.08);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.btn-primary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.lookup-form {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.appointments-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appointment-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--bg);
+}
+
+.appointment-item.cancelado {
+  opacity: 0.6;
+}
+
+.appointment-info strong {
+  display: block;
+  color: var(--text);
+}
+
+.appointment-info span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.status-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.status-tag.agendado {
+  background: rgba(15, 139, 141, 0.12);
+  color: var(--primary-dark);
+}
+
+.status-tag.cancelado {
+  background: rgba(200, 60, 60, 0.12);
+  color: #a83232;
+}
+
+.btn-cancel {
+  border: 1px solid #c83c3c;
+  color: #a83232;
+  background: transparent;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background: #c83c3c;
+  color: #fff;
+}
+
+.status-message.success {
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.status-message.error {
+  color: #a83232;
+  font-weight: 600;
+}

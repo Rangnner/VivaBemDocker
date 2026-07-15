@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Viva Bem — Nossos Profissionais</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">💙 Clínica Viva Bem</div>
+      <nav>
+        <a href="index.html" class="active">Profissionais</a>
+        <a href="agendamento.html">Agendamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Nossos Profissionais</h1>
+      <p>Consulte a disponibilidade e as especialidades da nossa equipe de saúde.</p>
+    </section>
+
+    <section class="filters card">
+      <div class="filter-field">
+        <label for="specialty-select">Especialidade</label>
+        <select id="specialty-select">
+          <option value="">Todas as especialidades</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="name-search">Buscar por nome</label>
+        <input type="text" id="name-search" placeholder="Ex: Ana, Carlos..." />
+      </div>
+      <button id="clear-filters" class="btn-secondary">Limpar filtros</button>
+    </section>
+
+    <section id="status-message" class="status-message" hidden></section>
+
+    <section id="professionals-grid" class="professionals-grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Clínica Viva Bem — Cuidar de você é a nossa prioridade.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
